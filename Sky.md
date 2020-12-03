@@ -17,7 +17,7 @@ var skybox = new XR.Sky()
 * `cubemap` (2D representation of a box, six images)
 * `depth` (uses a  depth map)
 
-## skybox
+## skybox  ([demo](https://xrjs.dev/examples/objects/sky/skybox.html))
 a single image 
 
 ![skybox](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Rheingauer_Dom%2C_Geisenheim%2C_360_Panorama_%28Equirectangular_projection%29.jpg/320px-Rheingauer_Dom%2C_Geisenheim%2C_360_Panorama_%28Equirectangular_projection%29.jpg)
@@ -28,7 +28,7 @@ new XR.Sky({
 });
 
 ```
-## cubemap
+## cubemap ([demo](https://xrjs.dev/examples/objects/sky/cubemap.html))
 
 ![skybox](https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Women%27s_Cross_Country_5KM_Relay_CubeMap_360.png/320px-Women%27s_Cross_Country_5KM_Relay_CubeMap_360.png)
  
@@ -54,7 +54,7 @@ new XR.Sky({
 });
 ```
 
-## depth
+## depth ([demo](https://xrjs.dev/examples/objects/sky/depth.html))
 use 360 panoramas with depth maps to apply vertex displacement and create 6 degrees of freedom 360 panoramic environment.
 
 ![depth](https://raw.githubusercontent.com/mrdoob/three.js/d7eaacd26cea9aa7df30a448be9112975e57bf3f/examples/textures/kandao3.jpg)
