@@ -47,11 +47,6 @@ The goal is to create a single framework to keep things simple for developers.
 * [AudioIn()](AudioIn) audio input
 * [Pointer()](Pointer) get when user is pointing at
 
-## Multiplayer
-* [Server()](https://github.com/joshstovall/XR.js/wiki/Server) start a server
-* [Room()](https://github.com/joshstovall/XR.js/wiki/Room) create a room
-
-
 # Getting Started 
 To get things set up, first create a [`Reality()`](Reality). 
 ```js
