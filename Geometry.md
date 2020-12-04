@@ -22,6 +22,8 @@ These functions wrap the [three.js geometries](https://threejs.org/docs/#api/en/
 | Name | Type | Options | Default | Description |
 | :- | :-: | :-: | :-: | :-: |
 |[**`blend`**](#blend) |string|`none` `normal` `add` `subtract` `multiply`|`normal` |object's blend mode |
+|[**`bumpMap`**](#bumpMap) |string|| |bump map file |
+|[**`bumpScale`**](#bumpScale) |float||`0.5` |bump map scale |
 |[**`color`**](#color) |color |                                           | `white` |  color of object |
 |[**`position`**]()    |array |`[x,y,z]` coordinates                      |`[0,0,0]`| position of object  |
 |[**`rotation`**]()    |array |`[x,y,z]` Euler rotation                   |`[0,0,0]`| rotation of object  |
