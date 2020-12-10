@@ -22,7 +22,7 @@ The goal is to create a single framework to keep things simple for developers.
 
 ## Objects
 * [Geometry](Geometry) basic objects
-* [Model()](Loaders) load models
+* [Model()](Model) load models
 * [Light()](Light) lighting objects
 * [Fog()](Fog) add fog to scene
 * [Sky()](Sky) add a sky
