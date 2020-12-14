@@ -9,18 +9,12 @@ var myButton = new XR.Button();
 ```
 ## Example
 ```js
-var user = new XR.User({
-   input:'gamepad'
-});
-
 // setup controllers
 new XR.Gamepad();
 
-controller.right.joystick
+// create a pointer
+new XR.Pointer();
 
-var rightPointer = new XR.Pointer({
-  bind: rightController
-});
 // create button
 var myButton = new XR.Button({
    text: 'hello world',
