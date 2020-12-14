@@ -31,13 +31,13 @@ var right = hand[1];
 ```js
 import * as XR from '/XR.js';
 
-var reality = new XR.Reality();
+new XR.Reality();
 
 // basic light
-var light1 = new XR.Light();
+new XR.Light();
 
 // green spotlight
-var light1 = new XR.Hands({
+new XR.Light({
     color:'green',
     type:'spotlight'
 });
