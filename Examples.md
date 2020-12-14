@@ -21,10 +21,10 @@ var reality = new XR.Reality();
 var hand = new XR.Hands();
 
 // left hand
-var left = hand[0];
+var left = hand.left;
 
 // right hand
-var right = hand[1];
+var right = hand.right;
 ```
 
 **Lighting** [live demo](https://xrjs.dev/examples/objects/light/)
