@@ -9,7 +9,7 @@
 * [Reality](Reality)
 * [Physics](Physics)
 * [Locomotion](Locomotion)
-* [Animation](Animate)
+* [Animate](Animate)
 
 ### Objects
 * [Geometry](Geometry)
@@ -30,6 +30,11 @@
 * [Haptics](Haptics)
 * [Pointer](Pointer)
 * [Hands](Hands) 
+
+### Sensors
+* [Accelerometer](Accelerometer)
+* [Gyroscope](Gyroscope)
+* [Compass](Compass)
 
 ### User Interface
 * [Text](Text)
