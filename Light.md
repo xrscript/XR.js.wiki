@@ -17,16 +17,24 @@ var light = new XR.Light(options);
 ## Parameters
 | Name | Type | Options | Default | Description | 
 | :-  | :-: | :-: | :-: |  :-: | 
-| **`type`** |  `string` | `ambient` `directional` `hemisphere` `point` `rectArea` `spotlight ` | `point` | type of light |
-| **`color`** |  `color ` |  `white`|  | light color |
-| **`intensity`** |  `float `|  `0` to `1` | `1` | The light's intensity, or strength  |
-| **`distance`** |  `int `| > `0` | `0` | Maximum range of the light |
-| **`decay`** |  `float `|  `0` to `1` | `0` | The amount the light dims along the distance of the light |
-| **`position`** | array  | | `[0,0,0]` | position of light     |
+| **`type`** |  string | `ambient` `directional` `hemisphere` `point` `rect` `spot ` | `point` | type of light |
+| **`color`** |  color | |  `white` | light color |
+| **`decay`** |  float |  `0` to `1` | `0` | The amount the light dims along the distance of the light |
+| **`distance`** |  int| > `0` | `0` | Maximum range of the light |
+| **`helper`** | bool  | | `false` | add a helper     |
+| **`intensity`** |  float|  `0` to `1` | `1` | The light's intensity, or strength  |
+| **`position`** | array  | xyz coordinates | `[0,0,0]` | position of light     |
 
 # 
 ### `type`
-`ambient`, `directional`, `hemisphere`, `point`, `rectArea`, `spotlight `
+Type of light.
+
+* [`ambient`](https://threejsfundamentals.org/threejs/threejs-lights-ambient.html) globally illuminates all objects in the reality equally
+* [`directional`](https://threejsfundamentals.org/threejs/threejs-lights-directional.html) emitted in a specific direction (like the sun)
+* [`hemisphere`](https://threejsfundamentals.org/threejs/threejs-lights-hemisphere.html) positioned directly above the scene, with color fading from the sky color to the ground color
+* [`point`](https://threejsfundamentals.org/threejs/threejs-lights-point.html) gets emitted from a single point in all directions (like a lightbulb)
+* [`rect`](https://threejsfundamentals.org/threejs/threejs-lights-rectarea.html) emits light uniformly across the face a rectangular plane (like a window or ceiling panel light) 
+* [`spot`](https://threejsfundamentals.org/threejs/threejs-lights-spot-w-helper.html) emitted from a single point in one direction (like a flashlight)
 
 ### `color`
 Color of the light.
@@ -39,3 +47,6 @@ Maximum range of the light. Default is 0 (no limit).
 
 ### `decay`
 The amount the light dims along the distance of the light
+
+### `helper`
+Adds a light helper.  Useful for debugging.
