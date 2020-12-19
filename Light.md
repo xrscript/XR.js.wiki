@@ -26,6 +26,8 @@ var light = new XR.Light(options);
 | **`intensity`** |  float|  `0` to `1` | `1` | The light's intensity, or strength  |
 | **`penumbra`** | float  | `0` to `1` | `1` | makes edges softer    |
 | **`position`** | array  | xyz coordinates | `[0,0,0]` | position of light     |
+| **`width`** | float  | | `1` | width (for rect lights)     |
+| **`height`** | float  |  | `1` |height (for rect lights)     |
 
 # 
 ### `type`
