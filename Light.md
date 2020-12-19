@@ -11,7 +11,7 @@ var options = {
    distance: 100,
    decay: 1
 }
-var light = new XR.Light(options)
+var light = new XR.Light(options);
 ```
 
 ## Parameters
