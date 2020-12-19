@@ -6,7 +6,7 @@ Create a floor
 var floor = new XR.Floor()
 ```
 
-It is a [`Plane()`](plane), pre-rotated to act as a floor.
+It is a [`Plane()`](Geometry#plane), pre-rotated to act as a floor.
 
 Physics are turned on by default--objects can bounce on the floor.
 
