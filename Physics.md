@@ -44,8 +44,9 @@ new XR.Box({
 ---
 
 ### gravity
-if a single number, gravity will exist downward
-if an array, there can me multi-dimensional gravity [x_force,y_force,z_force]
+if a single number, gravity will exist along the y axis
+
+if an array, there can me multi-dimensional gravity [`x_force`,`y_force`,`z_force`]
 
 ---
 
