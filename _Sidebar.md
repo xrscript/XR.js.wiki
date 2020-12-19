@@ -37,7 +37,10 @@
 * [Compass](Compass)
 
 ### User Interface
-* [Text](Text)
 * [Button](Button)
 * [Dropdown](Dropdown)
+* [Overlay](Overlay)
+* [Radial](Radial)
 * [Splash](Splash)
+* [Slider](Slider)
+* [Text](Text)
