@@ -20,4 +20,4 @@ function listen(e){
 | Name | Type | Default | Description | 
 | :-: | :-: | :-: | :-: | 
 | **`action`** | function| | function to call on gyroscope updates |
-| **`scale`** | array| [-1, 1] | set min/max axis values |
+| **`scale`** | array| `[-1, 1]` | set min/max axis values |
