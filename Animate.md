@@ -1,9 +1,6 @@
 # `Animate()`
 
-
-Animations handled using [**Tween.js**](https://github.com/tweenjs/tween.js/).
-
-See the Tween.js [User Guide](https://github.com/tweenjs/tween.js/blob/master/docs/user_guide.md).
+XR.js uses [**Tween.js**](https://github.com/tweenjs/tween.js/) for animations. (See the [Tween.js User Guide](https://github.com/tweenjs/tween.js/blob/master/docs/user_guide.md))
 
 
 ### Basic Use
@@ -44,24 +41,28 @@ new XR.Animate({
 | [**`type`**](#type) |  `string`| `absolue` `relative`| `0`| see below|
 | [**`velocity`**](#velocy) | `bool`| | `false`| if true, object will continue moving after the transofrmation |
 | [**`at`**](#at) |  `object` or `array`| | | which object(s) to apply the animation |
-| [**`color`**](#color) |  | | | end color |
-| [**`position`**](#position) |  | | | end position |
-| [**`rotation`**](#rotation) |  | | | end rotation |
-| [**`repeat`**](#repeat) |  `int`| | `0`| number of times to repeat |
-| [**`yoyo`**](#yoyo) |  `bool`| | `false`| repeat animation yoyo style |
-| [**`delay`**](#delay) | `int`| | `0`| on-set delay (ms) |
+| [**`repeat`**](#repeat) | int| | `0`| number of times to repeat |
+| [**`yoyo`**](#yoyo) |  bool| | `false`| repeat animation yoyo style |
+| [**`delay`**](#delay) | int| | `0`| on-set delay (ms) |
+|  |  |  |  |  |
+| [**`color`**](#color)       | color  | | `null` | end color |
+| [**`position`**](#position) | vector | | `null` | end position |
+| [**`rotation`**](#rotation) | vector | | `null` | end rotation |
+| [**`opacity`**](#opacity)   | vector | | `null` | end opacity |
 
 ## Parameters
 
 
 #### `type`
 Options: `absolute` `relative`
+##### `absolute`
 
 this would move an object to (4,0,0) coordinates
 ```
 type: 'absolute'
 position:{ x: 4, y: 0, z: 0 }
 ```
+##### `relative`
 this would move an object right 4 units, reguardles of its starting position
 ```
 type: 'relative',
