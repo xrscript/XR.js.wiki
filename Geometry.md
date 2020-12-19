@@ -35,7 +35,7 @@ These functions wrap the [three.js geometries](https://threejs.org/docs/#api/en/
 |[**`mass`**]()        |int | greater than `0`                            |         |object's  mass/weight |
 |[**`wireframe`**]()   |bool  |                                           |`false`  | render as a wireframe |
 |[**`map`**]()          |string|                                           |         | map a texture file |
-|[**`material`**]()     |string|`basic` `depth` `lambert` `normal` `phong` `physical` `standard` | `standard` | object material |
+|[**`material`**]()     |string|`basic` `depth` `lambert` `mirror` `normal` `phong` `physical` `standard` | `standard` | object material |
 
 
 ### `blend`
@@ -59,7 +59,7 @@ Map a texture to the object
 
 ### `material`
 Meterial of the object
-> Options `basic` `depth` `lambert` `normal` `phong` `physical` `standard`  
+> Options `basic` `depth` `lambert` `mirror` `normal` `phong` `physical` `standard`  
 See https://threejsfundamentals.org/threejs/lessons/threejs-materials.html
 
 ## All Geometries
