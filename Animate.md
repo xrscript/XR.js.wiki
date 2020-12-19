@@ -1,11 +1,11 @@
 # `Animate()`
 
-XR.js uses [**Tween.js**](https://github.com/tweenjs/tween.js/) for animations. (See the [Tween.js User Guide](https://github.com/tweenjs/tween.js/blob/master/docs/user_guide.md))
+XR.js uses [**Tween.js**](https://github.com/tweenjs/tween.js/) for animations. 
 
+See the [live demos](https://xrjs.dev/examples/animation/).
 
-### Basic Use
 ## Example
-**Rotation** [live demo](https://xrjs.dev/examples/animate/rotation.html)
+**Rotation** ([demo](https://xrjs.dev/examples/animate/rotation.html))
 ```js
 var box = new XR.Box();
 new XR.Animate({
@@ -14,7 +14,7 @@ new XR.Animate({
     duration: 1000
 });
 ```
-**Scale**
+**Scale**  ([demo](https://xrjs.dev/examples/animate/scale.html))
 ```js
 var myBox = new XR.Box();
 new XR.Animate({
@@ -25,7 +25,7 @@ new XR.Animate({
     delay:1000
 });
 ```
-**Opacity**
+**Opacity** ([demo](https://xrjs.dev/examples/animate/opacity.html))
 ```js
 var myBox = new XR.Box();
 new XR.Animate({
@@ -45,7 +45,9 @@ new XR.Animate({
 | [**`yoyo`**](#yoyo) |  bool| | `false`| repeat animation yoyo style |
 | [**`delay`**](#delay) | int| | `0`| on-set delay (ms) |
 |  |  |  |  |  |
-| [**`color`**](#color)       | color  | | `null` | end color |
+| [**`ease`**](#ease)           | string| `back` `bounce` `circ` `cubic` `elastic` `exponential` `linear` `quad` `quart` `quint` `sine` | `linear`| ease type |
+| [**`direction`**](#direction) | string| `in` `out` `inout` | `intout`| ease direction |
+|  |  |  |  |  || [**`color`**](#color)       | color  | | `null` | end color |
 | [**`position`**](#position) | vector | | `null` | end position |
 | [**`rotation`**](#rotation) | vector | | `null` | end rotation |
 | [**`opacity`**](#opacity)   | vector | | `null` | end opacity |
@@ -72,16 +74,11 @@ position:{ x: 4, y: 0, z: 0 }
 #### `velocity`
 if true, object will continue moving after the transofrmation according to linear & angular velocity
 
+#### `ease`
+Options: `back` `bounce` `circ` `cubic` `elastic` `exponential` `linear` `quad` `quart` `quint` `sine`
 
-#### `ease `
+see [TweenJS easing graphs](https://sole.github.io/tween.js/examples/03_graphs.html)
 
-Options: `back` `bounce` `circ` `elastic` `cubic` `linear` `quad` `quart` `quint` `sine`
-
-ease type
-`in` `out` `inout`
-
+#### `direction`
+Options: `in` `out` `inout`  
 See the [easing functions](https://www.createjs.com/demos/tweenjs/tween_sparktable)
-https://www.createjs.com/docs/tweenjs/classes/Ease.html   
-
-___ 
-See the [live demo](https://xrjs.dev/examples/animation/).
