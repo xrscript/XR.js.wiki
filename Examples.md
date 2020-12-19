@@ -39,7 +39,7 @@ new XR.Light();
 // green spotlight
 new XR.Light({
     color:'green',
-    type:'spotlight'
+    type:'spot'
 });
 ```
 
