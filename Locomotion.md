@@ -1,17 +1,6 @@
 # `Locomotion()`
-Move the [`User()`]() around their [`Reality()`]().
-```js
-// create a user
-var user = new XR.User();
+Move the user around their [`Reality()`]().
 
-// add locomotion
-new XR.Locomotion({
-    at: user,
-    type:'fly',
-    direction: controller[0].orientation(),
-    speed:     controller[0].grip(), 
-});
-```
 # Parameters
 | Name | Type | Options | Description | 
 | :-: | :-: | :-: | :-: | 
@@ -21,15 +10,15 @@ new XR.Locomotion({
 | **`speed`**     | object |   | object to bind speed |
 
 # Options
-#### `fly`
+#### `fly` ([live demo](https://xrjs.dev/examples/locomotion/fly.html))
 move in 3 dimensions
 ```js
 new XR.Locomotion({
-    type:'play',
+    type:'fly',
     bind: controller.right.trigger,
 });
 ```
-#### `teleport`
+#### `teleport` ([live demo](https://xrjs.dev/examples/locomotion/teleport.html))
 point & click style 
 ```js
 new XR.Locomotion({
@@ -37,7 +26,7 @@ new XR.Locomotion({
     bind: controller.right.trigger,
 });
 ```
-#### `walk`
+#### `walk` ([live demo](https://xrjs.dev/examples/locomotion/walk.html))
 move along a plane
 ```js
 new XR.Locomotion({
@@ -54,4 +43,3 @@ new XR.Locomotion({
 [VR Locomotion in the New Era of Virtual Reality: An Empirical Comparison of Prevalent Techniques](https://doi.org/10.1155/2019/7420781)
 
 
-See the [live demo](https://xrjs.dev/examples/locomotion/walk.html).
