@@ -7,11 +7,11 @@ Create a light.
 var options = {
    type: "ambient",
    color: 0xFF0000,
-   intensity : 1, 
-   distance : 0.0,
-   decay : 1
+   intensity: 1, 
+   distance: 100,
+   decay: 1
 }
-var light = new XR.Light()
+var light = new XR.Light(options)
 ```
 
 ## Parameters
