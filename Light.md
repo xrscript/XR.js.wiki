@@ -18,6 +18,7 @@ var light = new XR.Light(options);
 | Name | Type | Options | Default | Description | 
 | :-  | :-: | :-: | :-: |  :-: | 
 | **`type`** |  string | `ambient` `directional` `hemisphere` `point` `rect` `spot ` | `point` | type of light |
+| **`angle`** | float  | | `1` |Maximum angle of light dispersion from its direction whose upper bound is Math.PI/2 (makes spotlight wider)   |
 | **`color`** |  color | |  `white` | light color |
 | **`decay`** |  float |  `0` to `1` | `0` | The amount the light dims along the distance of the light |
 | **`distance`** |  int| > `0` | `0` | Maximum range of the light |
