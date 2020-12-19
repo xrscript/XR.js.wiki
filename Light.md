@@ -23,6 +23,7 @@ var light = new XR.Light(options);
 | **`distance`** |  int| > `0` | `0` | Maximum range of the light |
 | **`helper`** | bool  | | `false` | add a helper     |
 | **`intensity`** |  float|  `0` to `1` | `1` | The light's intensity, or strength  |
+| **`penumbra`** | float  | `0` to `1` | `1` | makes edges softer    |
 | **`position`** | array  | xyz coordinates | `[0,0,0]` | position of light     |
 
 # 
