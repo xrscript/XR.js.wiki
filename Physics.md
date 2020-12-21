@@ -6,9 +6,8 @@ XR.js uses [Physijs](https://chandlerprall.github.io/Physijs/) for physics simul
 Physics can be configured when creating a [`Reality()`](Reality).
 ```js
 new XR.Reality({
-   physics: true, // default is true
-   gravity: -10,
-   bounce: 1,
+   physics: true,         // default is true
+   gravity: [0, -10, 0],  // downward gravity
 });
 ```
 Add a new object
