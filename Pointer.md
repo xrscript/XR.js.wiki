@@ -15,13 +15,16 @@ See the [live demo](https://xrjs.dev/examples/gamepad/pointer.html).
 
 ## Example
 ```js
-var options = {
+// setup controller
+var controller = new XR.Gamepad();
+
+// setup pointer
+new XR.Pointer({
    type: '3D',
    length: 10,
    action: myFunction,
-   bind: controller[1]
-};
-var pointer = new XR.Pointer(options);
+   bind: controller.right
+});
 ```
 
 ![](https://cs-wordpress-static-assets.s3.amazonaws.com/uploads/2019/09/1-RaycastInputHeader-small.jpg)
