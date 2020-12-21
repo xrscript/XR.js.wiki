@@ -36,7 +36,7 @@ Type of light.
 * [`ambient`](https://threejsfundamentals.org/threejs/threejs-lights-ambient.html) globally illuminates all objects in the reality equally
 * [`directional`](https://threejsfundamentals.org/threejs/threejs-lights-directional.html) emitted in a specific direction (like the sun)
 * [`hemisphere`](https://threejsfundamentals.org/threejs/threejs-lights-hemisphere.html) positioned directly above the scene, with color fading from the sky color to the ground color
-* [`point`](https://threejsfundamentals.org/threejs/threejs-lights-point.html) gets emitted from a single point in all directions (like a lightbulb)
+* [`point`](https://threejsfundamentals.org/threejs/threejs-lights-point.html) emitted from a single point in all directions (like a lightbulb)
 * [`rect`](https://threejsfundamentals.org/threejs/threejs-lights-rectarea.html) emits light uniformly across the face a rectangular plane (like a window or ceiling panel light) 
 * [`spot`](https://threejsfundamentals.org/threejs/threejs-lights-spot-w-helper.html) emitted from a single point in one direction (like a flashlight)
 
