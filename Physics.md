@@ -23,18 +23,19 @@ new XR.Box({
 
 ## Parameters
 an object's physics can be configured with these parameters
-| Name | Type | Options | Default | Description |
-| :- | :-: | :-: | :-: | :-: |
-|**`physics`** | bool| |`true` | physics on or off |
-|**`bounce`**| array | | `white` |  amount of bounce |
-|**`friction`**| array | | `white` |  amount of friction |
-|**`mass`**| int | > 0 (`0 is off`) | `1` |  mass of object |
+| Name         | Type  | Options | Default | Description |
+| :-           | :-:   | :-:     | :-: | :-: |
+|**`physics`** | bool  |         |`true` | physics on or off |
+|**`bounce`**  | float |         | `0.5` |  amount of bounce |
+|**`friction`**| float |         | `0.5` |  amount of friction |
+|**`mass`**    | int   | > 0 (`0 is off`) | `1` |  mass of object |
 
 
 
 
 
 We can turn physics on/off per object.
+
 ```js
 new XR.Box({
    physics: false   
@@ -46,6 +47,11 @@ new XR.Box({
 if a single number, gravity will exist along the y axis
 
 if an array, there can me multi-dimensional gravity [`x_force`,`y_force`,`z_force`]
+
+---
+
+### mass
+if `0`, object will be fixed in space (but other objects will still bounce off it)
 
 ---
 
