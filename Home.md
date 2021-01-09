@@ -16,7 +16,7 @@ The goal is to create a single framework to keep things simple for developers.
 
 ## General
 * [Reality()](Reality) create a reality
-* [Physics()](Physics) physics simulation
+* [Physics](Physics) physics simulation
 * [Animate()](Animate) animate objects
 * [Locomotion()](Locomotion) move user
 
@@ -60,11 +60,6 @@ Lets add a few [objects](objects) to our reality.
 var floor = new XR.Floor();
 var box   = new XR.Box();
 ```
-To interact with the user, add a [`User()`](User).
-```js
-var user = new XR.User();
-```
-Now we can give them controllers, hands, or move them around the reality.
 
 We can add controllers with [`Gamepad()`](Gamepad) or hands with [`Hands()`](Hands).
 ```js
