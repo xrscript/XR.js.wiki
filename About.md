@@ -1,4 +1,4 @@
-**XRscript** seeks to make a javascript library for XR experiences.  
+**XR.js** seeks to make a javascript library for XR experiences.  
 
 The goal is to create a full-featured game engine for the web.  
 
